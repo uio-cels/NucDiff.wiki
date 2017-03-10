@@ -34,7 +34,7 @@ The **query_blocks.gff** file contains following information for each aligned re
 
  
 <br><br>
-If the query sequence has inversion and/or reshuffling differences, than information about inverted and/or reshuffled regions will be added to the file.
+If the query sequence has inversion and/or reshuffling differences, then information about inverted and/or reshuffled regions will be added to the file.
  
 An example of the **query_blocks.gff** file when the query sequence has inversion and reshuffling differences:
 ```
@@ -68,7 +68,7 @@ The **query_blocks.gff** file contains following information for each inverted/r
 
 
 <br><br>
-If the query sequence has translocation and/or relocation differences, than information about translocated and/or relocated regions will be added to the file.
+If the query sequence has translocation and/or relocation differences, then information about translocated and/or relocated regions will be added to the file.
  
 An example of the **query_blocks.gff** file when the query sequence has relocation and translocation differences:
 ```
